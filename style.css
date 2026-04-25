@@ -1,0 +1,85 @@
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  padding: 20px;
+}
+
+.card {
+  margin-top: 45px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 10px;
+  background: #f9fafb;
+  margin-bottom: 10px;
+}
+
+.left {
+  color: #333;
+}
+
+.right {
+  background: #ffe082;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #555;
+}
+
+
+.card2 {
+  margin-top: 45px;
+  background: #fff;
+  padding: 25px;
+  border-collapse: collapse;
+  max-width: 800px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 800px;
+  justify-content: space-between;
+  margin: 95px;
+}
+
+
+.map-card {
+  width: 100%;
+  max-width: 100%; /* Memastikan tidak terbatasi lebar */
+  margin: 20px 0;
+  background: white;
+  padding: 0; /* Penting: 0 agar peta menempel ke pinggir kotak */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden; /* Memastikan pojok peta ikut melengkung sesuai border-radius */
+}
+
+.map-card h3 {
+  padding: 15px 20px;
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.map-card iframe {
+  width: 100%;
+  height: 200px; /* Sesuai permintaan: ukuran lebih pendek */
+  display: block; /* Menghilangkan sela/gap di bawah peta */
+  border: none;
+}
